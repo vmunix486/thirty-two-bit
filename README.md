@@ -36,16 +36,6 @@ Just `cd` into the `src` directory and type `make`. It will compile all the cros
 
 If you want to have some other programs, you can go to `extapps/` and type `make` to compile all the extra programs, or do them piecemeal by perusing around the `Makefile`.
 
-# TODO
-
- - Add support for making floppinux target
- - Add ALSA
- - Add Rogue (I don't like nethack)
- - Add tiny386, simh, and gxemul because why the heck not
- - Add Dokuwiki
-  - Add PHP
-   - Add lighttpd if busybox httpd doesn't work
-
 # Notes
 
 Do not expect this to be a full-out daily drivenment linux distro for your 386. This is basically a toy that you can play around with. Once I get this working, you should actually go work on Fiwix, because it is a Microkernel, and needs a lot more help working on it, along with it being a lot better to use than old linux.
